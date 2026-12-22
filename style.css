@@ -1,0 +1,50 @@
+
+/* General styling */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    width: 60%;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+    color: #2563eb;
+}
+
+/* Subheading */
+h2 {
+    color: #333333;
+}
+
+/* Paragraph */
+p {
+    color: #666666;
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #1e40af;
+}
